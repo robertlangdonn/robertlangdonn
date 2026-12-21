@@ -1,6 +1,6 @@
 ### Prasad Khake
 
-LLM inference bottlenecks change with the hardware and implementation. I test efficiency papers and tuning advice on systems ranging from a 16 GB MacBook to rented datacenter GPUs.
+I build systems that run on real hardware, from ESP32 boards to LLM inference, and measure whether they actually work. I designed and shipped [paperd.ink](https://www.paperd.ink), contribute to vLLM and Apple MLX, and build production LLM pipelines and healthcare software.
 
 **KV Cache Reality Lab** — [kv-cache-tax](https://github.com/robertlangdonn/kv-cache-tax): one model, one harness, M3 versus NVIDIA L4.
 
@@ -29,6 +29,8 @@ In review:
 - [mlx-lm #1329](https://github.com/ml-explore/mlx-lm/pull/1329) — approved tekken-v13 detokenizer root-cause fix; [writeup](https://prasadkhake.com/blog/mlx-tekken-detokenizer).
 - [mlx-lm #1552](https://github.com/ml-explore/mlx-lm/pull/1552) — fixes attention-sink eviction in the DeepSeek-V3.2 and GLM sparse-attention decode indexer and sparse-prefill path; independently confirmed on GLM-5.2 by another user.
 - [llm-compressor #3074](https://github.com/vllm-project/llm-compressor/pull/3074) — Whisper AWQ mapping.
+
+**Latest writing:** [DeepSeek-V3.2's sparse attention forgets its attention sinks — and the fix broke once already](https://prasadkhake.com/blog/deepseek-sparse-attention-sinks)
 
 **From scratch, honestly benchmarked**
 
