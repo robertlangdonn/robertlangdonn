@@ -1,6 +1,6 @@
 ### Prasad Khake
 
-I build systems that run on real hardware, from ESP32 boards to LLM inference, and measure whether they actually work. I designed and shipped [paperd.ink](https://www.paperd.ink), contribute to vLLM and Apple MLX, and build production LLM pipelines and healthcare software.
+I build systems that run on real hardware, from ESP32 boards to LLM inference, and measure whether they actually work. I designed and shipped [paperd.ink](https://www.paperd.ink), contribute to vLLM, Apple MLX, Qdrant and Apache Arrow, and build production LLM pipelines and healthcare software.
 
 **KV Cache Reality Lab** — [kv-cache-tax](https://github.com/robertlangdonn/kv-cache-tax): one model, one harness, M3 versus NVIDIA L4.
 
@@ -15,8 +15,10 @@ I build systems that run on real hardware, from ESP32 boards to LLM inference, a
 
 **Open source** (as robertlangdonn)
 
-Seven merged pull requests:
+Nine merged pull requests:
 
+- **apache/arrow-rs:** [#12951](https://github.com/apache/arrow-rs/pull/12951) — `can_cast_types` no longer approves struct casts that `cast` can't do when the fields are in a different order.
+- **qdrant/qdrant:** [#12400](https://github.com/qdrant/qdrant/pull/12400) — geo searches no longer miss stored points at the north pole.
 - **vllm-project/llm-compressor:** [#2938](https://github.com/vllm-project/llm-compressor/pull/2938) — Cohere2MoE AWQ and SmoothQuant mappings, plus DeepseekV2 AWQ; [#3072](https://github.com/vllm-project/llm-compressor/pull/3072) — Glm4MoeLite SmoothQuant mapping; [#3073](https://github.com/vllm-project/llm-compressor/pull/3073) — Nanbeige SmoothQuant mapping.
 - **ScrollPrize/villa:** [#1177](https://github.com/ScrollPrize/villa/pull/1177) — zarr 3 multiscale read fix; [#1373](https://github.com/ScrollPrize/villa/pull/1373) — opt-in chunk cache. This work won a $1,000 [Vesuvius Challenge](https://scrollprize.org) Progress Prize.
 - **ml-explore/mlx-lm:** [#1349](https://github.com/ml-explore/mlx-lm/pull/1349) — Gemma 4 unified checkpoint loading.
